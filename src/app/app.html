@@ -122,6 +122,35 @@
             </li>
           }
         </ul>
+      } @else if (entry.command === 'projects') {
+        <div class="projects-list">
+          @for (project of projects; track project.id) {
+            <section class="project-entry">
+              <h2 class="project-title">{{ project.name }}</h2>
+
+              <p class="project-meta">
+                {{ project.role }} · {{ project.period }}
+              </p>
+
+              <p class="project-description">{{ project.description }}</p>
+
+              <p class="project-stack">
+                Stack: {{ project.technologies.join(', ') }}
+              </p>
+
+              @if (project.repositoryUrl; as url) {
+                <a
+                  class="project-link"
+                  [href]="url"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Source code ↗
+                </a>
+              }
+            </section>
+          }
+        </div>
       } @else {
         <p class="command-output">{{ entry.output }}</p>
       }
