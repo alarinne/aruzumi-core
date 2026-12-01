@@ -247,6 +247,49 @@
   color: #551a8b;
 }
 
+.projects-list {
+  margin: 12px 0 20px;
+}
+
+.project-entry + .project-entry {
+  margin-top: 24px;
+}
+
+.project-title {
+  margin: 0;
+  color: #a47bd4;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.project-meta {
+  margin: 4px 0 8px;
+  color: #92909c;
+  font-size: 14px;
+}
+
+.project-description {
+  margin: 0 0 6px;
+  overflow-wrap: anywhere;
+}
+
+.project-stack {
+  margin: 0;
+  color: #92909c;
+  font-size: 14px;
+}
+
+.project-link {
+  display: inline-block;
+  margin-top: 6px;
+  color: #0000ee;
+  text-underline-offset: 3px;
+}
+
+.project-link:visited {
+  color: #551a8b;
+}
+
 @keyframes cursor-blink {
   50% {
     opacity: 0;
