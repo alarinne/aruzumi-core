@@ -151,6 +151,15 @@
             </section>
           }
         </div>
+      } @else if (entry.command === 'favorites') {
+        <dl class="skills-list">
+          @for (favorite of favorites; track favorite.category) {
+            <div class="skill-group">
+              <dt class="skill-category">{{ favorite.category }}</dt>
+              <dd class="skill-technologies">{{ favorite.description }}</dd>
+            </div>
+          }
+        </dl>
       } @else {
         <p class="command-output">{{ entry.output }}</p>
       }

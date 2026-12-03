@@ -9,6 +9,7 @@ import { CERTIFICATES } from './terminal/certificates';
 import { HARD_SKILLS, SOFT_SKILLS} from './terminal/skills';
 import { PROFILE_LINKS } from './terminal/links';
 import { PROJECTS} from './terminal/projects';
+import { FAVORITES } from './terminal/favorites';
 
 interface TerminalEntry{
   command: string;
@@ -34,6 +35,7 @@ export class App {
   readonly softSkills = SOFT_SKILLS;
   readonly profileLinks = PROFILE_LINKS;
   readonly projects = PROJECTS;
+  readonly favorites = FAVORITES;
 
   executeCommand(input: HTMLInputElement): void {
     const command = input.value.trim();
@@ -79,6 +81,10 @@ export class App {
         break;
 
       case 'projects':
+        output = '';
+        break;
+
+      case 'favorites':
         output = '';
         break;
 
